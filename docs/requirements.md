@@ -1,16 +1,16 @@
-# \# Requirements
+#  Requirements
 
 # 
 
-# \## Business context
+## Business context
 
 # 
 
-# Olist is a Brazilian e-commerce company that creates a connection between small and medium-sized businesses with customers via the biggest online marketplaces. Merchants rely on Olist's selling platform, payments and shipping functionalities rather than creating their own online shops. The primary actors are customers looking for and purchasing products, sellers are those who set up products on the platform and complete orders, and internal managers who manage operations, logistics, and growth. Using platform information, managers can identify product categories that bring in money, the areas in which deliveries are delayed, and the reasons for a poor rating. These insights help in seller onboarding, carrier partnership, marketing budgets, and the delivery experience. This project creates a data warehouse to transform Olist's raw data of orders, payments, delivery and reviews into a trusted single model for all the above decisions.
+Olist is a Brazilian e-commerce company that creates a connection between small and medium-sized businesses with customers via the biggest online marketplaces. Merchants rely on Olist's selling platform, payments and shipping functionalities rather than creating their own online shops. The primary actors are customers looking for and purchasing products, sellers are those who set up products on the platform and complete orders, and internal managers who manage operations, logistics, and growth. Using platform information, managers can identify product categories that bring in money, the areas in which deliveries are delayed, and the reasons for a poor rating. These insights help in seller onboarding, carrier partnership, marketing budgets, and the delivery experience. This project creates a data warehouse to transform Olist's raw data of orders, payments, delivery and reviews into a trusted single model for all the above decisions.
 
 # 
 
-# \## User stories
+# # User stories
 
 # 
 
