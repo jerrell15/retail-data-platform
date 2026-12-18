@@ -1,0 +1,56 @@
+1. Order status counts
+order_status
+delivered      96478
+shipped         1107
+canceled         625
+unavailable      609
+invoiced         314
+processing       301
+created            5
+approved           2
+Name: count, dtype: int64
+
+2. Orders with no delivery date, by status
+order_status
+shipped        1107
+canceled        619
+unavailable     609
+invoiced        314
+processing      301
+delivered         8
+created           5
+approved          2
+Name: count, dtype: int64
+
+3. Delivered orders with no delivery date: 8
+
+4. Unique customer_id: 99441 | unique customer_unique_id: 96096
+
+5. Reviews
+   duplicate review_id: 814
+   orders with more than 1 review: 547
+   orders with no review: 768
+
+6. Payments
+   orders with more than 1 payment row: 2961
+   payment_installments = 0: 2
+payment_type
+credit_card    76795
+boleto         19784
+voucher         5775
+debit_card      1529
+not_defined        3
+Name: count, dtype: int64
+
+7. Items
+   orders with more than 1 item: 9803
+   orders with no items: 775
+   items with unknown product: 0
+   items with unknown seller: 0
+
+8. Categories missing from translation file:
+['pc_gamer', 'portateis_cozinha_e_preparadores_de_alimentos']
+
+9. Geolocation unique zip prefixes: 19015
+
+10. Delivered before purchase: 0
